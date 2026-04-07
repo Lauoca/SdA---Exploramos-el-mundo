@@ -1,0 +1,1194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>neo</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260407092805OWZCXT</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260407092805HM8N7W</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>“Exploramos el mundo: creación de una revista digital de destinos turísticos”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Laura Ocaña Fernández</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Este recurso educativo ha sido elaborado para el alumnado de 1.º ESO dentro del área de Lengua Castellana y Literatura. Su objetivo principal es desarrollar competencias específicas de esta área, relacionadas con la comprensión lectora, la expresión oral y escrita, al mismo tiempo que se fomenta la competencia digital. Como producto final, el alumnado realizará una ficha técnica digital de un país. Estas fichas, junto con las de sus compañeros, formarán una revista digital de destinos turísticos que se enviará a la agencia de viajes de la localidad. De forma resumida, para elaborar la ficha técnica, el alumnado utilizará Canva y realizará tareas que consisten en buscar información de un país, organizarla y representarla visualmente, para después realizar una exposición oral.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - non commercial - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-nc-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>neo</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-beta3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775546362879</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnoaglnr-7rfjpwab3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INICIO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglnr-7rfjpwab3</odePageId>
+      <odeBlockId>block-1774523655153-pxa7o2e3b</odeBlockId>
+      <blockName>Exploramos el mundo: creación de una revista digital de destinos turísticos.</blockName>
+      <iconName>stop</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglnr-7rfjpwab3</odePageId>
+          <odeBlockId>block-1774523655153-pxa7o2e3b</odeBlockId>
+          <odeIdeviceId>idevice-1774523655150-sj5cmi258</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Curso: </strong>1.º ESO </p>
+<p><strong>Área: </strong>Lengua Castellana y Literatura </p>
+<figure class="exe-figure position-center" style="width: 254px;"><img src="{{context_path}}/content/resources/Emoticonos viaje. jpg.jpg" title="Imágenes de viaje " width="254" height="254" alt="Emoticonos relacionados con viajar" />
+<figcaption class="figcaption"><span class="license"><span class="sep">Imagen: Travel around de word. Autor: Freepik. Fuente: Pinterest. Licencia: CC0 1.0 (dominio público)</span><a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en" class="license" target="_blank" rel="noopener"></a></span></figcaption>
+</figure>
+<p style="text-align: justify;">¿Te imaginas viajar por diferentes países sin salir del aula? En esta nueva situación de aprendizaje del área de Lengua, te convertirás en explorador o exploradora para descubrir lugares fascinantes del mundo.</p>
+<p style="text-align: justify;">Trabajarás en equipo con tus compañeros y compañeras para investigar un país. Buscaréis información sobre su ubicación, su cultura, su gastronomía, sus fiestas y otros aspectos interesantes. Después, aprenderéis a seleccionar lo más importante, organizarlo y explicarlo con vuestras propias palabras.</p>
+<p style="text-align: justify;">Con todo ese trabajo, crearéis una ficha técnica digital utilizando Canva, donde mostraréis de forma clara y atractiva todo lo que habéis aprendido. Además, tendréis la oportunidad de presentar vuestro país al resto de la clase mediante una exposición oral.</p>
+<p style="text-align: justify;">Finalmente, reuniremos todos vuestros trabajos para crear una revista digital de destinos turísticos que presentaremos a una agencia de viajes.</p>
+<p style="text-align: justify;">En este proyecto aprenderás a trabajar en equipo, mejorar tu comprensión lectora, expresarte mejor por escrito y hablar en público. Todo ello con la ayuda de tus profesoras, que os guiarán durante el proceso.</p>
+<p style="text-align: justify;">¿Preparado/a para empezar el viaje? ✈️</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774523655150-sj5cmi258","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Curso: </strong>1.º ESO </p>\n<p><strong>Área: </strong>Lengua Castellana y Literatura </p>\n<figure class=\"exe-figure position-center\" style=\"width: 254px;\"><img src=\"{{context_path}}/content/resources/Emoticonos viaje. jpg.jpg\" title=\"Imágenes de viaje \" width=\"254\" height=\"254\" alt=\"Emoticonos relacionados con viajar\" />\n<figcaption class=\"figcaption\"><span class=\"license\"><span class=\"sep\">Imagen: Travel around de word. Autor: Freepik. Fuente: Pinterest. Licencia: CC0 1.0 (dominio público)</span><a href=\"http://creativecommons.org/publicdomain/zero/1.0/deed.en\" class=\"license\" target=\"_blank\" rel=\"noopener\"></a></span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">¿Te imaginas viajar por diferentes países sin salir del aula? En esta nueva situación de aprendizaje del área de Lengua, te convertirás en explorador o exploradora para descubrir lugares fascinantes del mundo.</p>\n<p style=\"text-align: justify;\">Trabajarás en equipo con tus compañeros y compañeras para investigar un país. Buscaréis información sobre su ubicación, su cultura, su gastronomía, sus fiestas y otros aspectos interesantes. Después, aprenderéis a seleccionar lo más importante, organizarlo y explicarlo con vuestras propias palabras.</p>\n<p style=\"text-align: justify;\">Con todo ese trabajo, crearéis una ficha técnica digital utilizando Canva, donde mostraréis de forma clara y atractiva todo lo que habéis aprendido. Además, tendréis la oportunidad de presentar vuestro país al resto de la clase mediante una exposición oral.</p>\n<p style=\"text-align: justify;\">Finalmente, reuniremos todos vuestros trabajos para crear una revista digital de destinos turísticos que presentaremos a una agencia de viajes.</p>\n<p style=\"text-align: justify;\">En este proyecto aprenderás a trabajar en equipo, mejorar tu comprensión lectora, expresarte mejor por escrito y hablar en público. Todo ello con la ayuda de tus profesoras, que os guiarán durante el proceso.</p>\n<p style=\"text-align: justify;\">¿Preparado/a para empezar el viaje? ✈️</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglnx-jjulb0e4s</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a aprender? </pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a aprender? </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a aprender? </value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglnx-jjulb0e4s</odePageId>
+      <odeBlockId>block-1774524565296-9yrmla1j6</odeBlockId>
+      <blockName>Descripción</blockName>
+      <iconName>ask</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglnx-jjulb0e4s</odePageId>
+          <odeBlockId>block-1774524565296-9yrmla1j6</odeBlockId>
+          <odeIdeviceId>idevice-1774524565294-j6xxjrdt0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>🧭 <strong>¿Qué vamos a hacer?</strong><br /></p>
+<ol>
+<li>Primero, formaré parte de un grupo de trabajo con mis compañeros y compañeras.</li>
+<li>Después, junto a mi grupo, elegiré un país para investigarlo.</li>
+<li>Buscaré información sobre ese país: dónde está, su bandera, idioma, moneda, gastronomía, arquitectura y fiestas importantes.</li>
+<li>Leeré la información y seleccionaré lo más importante.</li>
+<li>Escribiré la información con mis propias palabras, de forma clara y ordenada.</li>
+<li>Diseñaré, junto a mi grupo, una ficha técnica digital en Canva con toda la información escrita previamente. </li>
+<li>Prepararé una exposición oral para explicar nuestro trabajo al resto de la clase.</li>
+<li>Escucharé y respetaré el trabajo de mis compañeros y compañeras.</li>
+<li>Participaré en la creación de una revista digital con todos los trabajos.</li>
+<li>Finalmente, realizaré una autoevaluación. </li>
+</ol>
+<p>❓ <strong>¿Qué aprendemos con todo esto?</strong></p>
+<ul>
+<li>Aprendo a buscar información, comprenderla y resumirla.</li>
+<li>Aprendo a expresarme mejor por escrito y de forma oral.</li>
+<li>Aprendo a trabajar en equipo y a respetar a los demás.</li>
+<li>Aprendo a crear contenidos digitales de forma creativa y organizada.</li>
+</ul>
+<p>Antes de empezar con este proyecto, recuerda algunos de los consejos sobre <a href="https://www.canva.com/design/DAHEN2cJn_0/RqeKV4yLbdyeG1bPeroGWQ/edit" title="">seguridad digital: </a></p>
+<figure class="exe-figure position-center" style="width: 373px;"><img src="{{context_path}}/content/resources/Captura de pantalla (982).png" title="Seguridad digital" width="373" height="897" alt="Imagen sobre cómo navegar en internet" />
+<figcaption class="figcaption"><span class="author">Laura Ocaña Fernández. Seguridad digital. Creative Commons CC-BY-NC-SA</span></figcaption>
+</figure>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774524565294-j6xxjrdt0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>🧭 <strong>¿Qué vamos a hacer?</strong><br /></p>\n<ol>\n<li>Primero, formaré parte de un grupo de trabajo con mis compañeros y compañeras.</li>\n<li>Después, junto a mi grupo, elegiré un país para investigarlo.</li>\n<li>Buscaré información sobre ese país: dónde está, su bandera, idioma, moneda, gastronomía, arquitectura y fiestas importantes.</li>\n<li>Leeré la información y seleccionaré lo más importante.</li>\n<li>Escribiré la información con mis propias palabras, de forma clara y ordenada.</li>\n<li>Diseñaré, junto a mi grupo, una ficha técnica digital en Canva con toda la información escrita previamente. </li>\n<li>Prepararé una exposición oral para explicar nuestro trabajo al resto de la clase.</li>\n<li>Escucharé y respetaré el trabajo de mis compañeros y compañeras.</li>\n<li>Participaré en la creación de una revista digital con todos los trabajos.</li>\n<li>Finalmente, realizaré una autoevaluación. </li>\n</ol>\n<p>❓ <strong>¿Qué aprendemos con todo esto?</strong></p>\n<ul>\n<li>Aprendo a buscar información, comprenderla y resumirla.</li>\n<li>Aprendo a expresarme mejor por escrito y de forma oral.</li>\n<li>Aprendo a trabajar en equipo y a respetar a los demás.</li>\n<li>Aprendo a crear contenidos digitales de forma creativa y organizada.</li>\n</ul>\n<p>Antes de empezar con este proyecto, recuerda algunos de los consejos sobre <a href=\"https://www.canva.com/design/DAHEN2cJn_0/RqeKV4yLbdyeG1bPeroGWQ/edit\" title=\"\">seguridad digital: </a></p>\n<figure class=\"exe-figure position-center\" style=\"width: 373px;\"><img src=\"{{context_path}}/content/resources/Captura de pantalla (982).png\" title=\"Seguridad digital\" width=\"373\" height=\"897\" alt=\"Imagen sobre cómo navegar en internet\" />\n<figcaption class=\"figcaption\"><span class=\"author\">Laura Ocaña Fernández. Seguridad digital. Creative Commons CC-BY-NC-SA</span></figcaption>\n</figure>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo0-dwrw0isvo</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Ficha técnica</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ficha técnica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Ficha técnica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo0-dwrw0isvo</odePageId>
+      <odeBlockId>block-1774616934808-va2etxzyl</odeBlockId>
+      <blockName>Herramienta para el producto final</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo0-dwrw0isvo</odePageId>
+          <odeBlockId>block-1774616934808-va2etxzyl</odeBlockId>
+          <odeIdeviceId>idevice-1774616934807-wfw98de1h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">🖥️ <strong>¿En qué consiste el producto digital?</strong><br /></p>
+<p style="text-align: justify;">El producto final será una<strong> ficha técnica digital</strong> sobre un país.</p>
+<p style="text-align: justify;">Esto significa que, junto a tu grupo, vais a crear una presentación visual en <strong>Canva </strong>donde recogeréis la información más importante del país que habéis elegido.</p>
+<p style="text-align: justify;">La ficha técnica debe ser clara, ordenada y atractiva. En ella incluiréis datos como:</p>
+<ul style="text-align: justify;">
+<li>Nombre del país</li>
+<li>Ubicación</li>
+<li>Bandera</li>
+<li>Idioma y moneda</li>
+<li>Gastronomía</li>
+<li>Arquitectura</li>
+<li>Fiestas o tradiciones</li>
+</ul>
+<p style="text-align: justify;">No se trata de copiar información, sino de explicarla con vuestras propias palabras y acompañarla de imágenes que ayuden a entender mejor el contenido.</p>
+<p style="text-align: justify;">El objetivo es que cualquier persona que vea vuestra ficha pueda conocer rápidamente cómo es ese país, como si fuera una página de una revista de viajes.</p>
+<p style="text-align: justify;"><br /></p>
+<p>🎨 <strong>¿Conocéis Canva?</strong></p>
+<p>Canva es una herramienta digital que sirve para crear diseños de forma fácil y divertida. Con ella podéis hacer presentaciones, carteles, infografías y muchos otros trabajos de manera visual y atractiva.</p>
+<p>En este proyecto utilizaremos Canva para crear vuestra ficha técnica del país, añadiendo textos, imágenes, colores y organizando la información de forma clara.</p>
+<p>Si ya la conoces, ¡genial! Podrás poner en práctica lo que sabes. Y si no la conoces, no te preocupes, te dejaré un tutorial para que aprendas a utilizarla paso a paso: </p>
+<figure class="exe-figure exe-media position-center license-CC0" style="width: 363px;" id="fig_4yhdfwrr4"><iframe width="363" height="190" src="https://www.youtube.com/embed/po7yiNQEb20?si=dDHKZctxO6kfznX1" allowfullscreen="allowfullscreen"></iframe>
+<figcaption class="figcaption"><span class="author">Canva para niños. Autor: EduArTIC - Fuente: You Tube - Licencia: Licencia estándar de YouTube. Disponible en: https://youtu.be/po7yiNQEb20?si=uvLfjbRbI9YeYTW4</span></figcaption>
+</figure>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774616934807-wfw98de1h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">🖥️ <strong>¿En qué consiste el producto digital?</strong><br /></p>\n<p style=\"text-align: justify;\">El producto final será una<strong> ficha técnica digital</strong> sobre un país.</p>\n<p style=\"text-align: justify;\">Esto significa que, junto a tu grupo, vais a crear una presentación visual en <strong>Canva </strong>donde recogeréis la información más importante del país que habéis elegido.</p>\n<p style=\"text-align: justify;\">La ficha técnica debe ser clara, ordenada y atractiva. En ella incluiréis datos como:</p>\n<ul style=\"text-align: justify;\">\n<li>Nombre del país</li>\n<li>Ubicación</li>\n<li>Bandera</li>\n<li>Idioma y moneda</li>\n<li>Gastronomía</li>\n<li>Arquitectura</li>\n<li>Fiestas o tradiciones</li>\n</ul>\n<p style=\"text-align: justify;\">No se trata de copiar información, sino de explicarla con vuestras propias palabras y acompañarla de imágenes que ayuden a entender mejor el contenido.</p>\n<p style=\"text-align: justify;\">El objetivo es que cualquier persona que vea vuestra ficha pueda conocer rápidamente cómo es ese país, como si fuera una página de una revista de viajes.</p>\n<p style=\"text-align: justify;\"><br /></p>\n<p>🎨 <strong>¿Conocéis Canva?</strong></p>\n<p>Canva es una herramienta digital que sirve para crear diseños de forma fácil y divertida. Con ella podéis hacer presentaciones, carteles, infografías y muchos otros trabajos de manera visual y atractiva.</p>\n<p>En este proyecto utilizaremos Canva para crear vuestra ficha técnica del país, añadiendo textos, imágenes, colores y organizando la información de forma clara.</p>\n<p>Si ya la conoces, ¡genial! Podrás poner en práctica lo que sabes. Y si no la conoces, no te preocupes, te dejaré un tutorial para que aprendas a utilizarla paso a paso: </p>\n<figure class=\"exe-figure exe-media position-center license-CC0\" style=\"width: 363px;\" id=\"fig_4yhdfwrr4\"><iframe width=\"363\" height=\"190\" src=\"https://www.youtube.com/embed/po7yiNQEb20?si=dDHKZctxO6kfznX1\" allowfullscreen=\"allowfullscreen\"></iframe>\n<figcaption class=\"figcaption\"><span class=\"author\">Canva para niños. Autor: EduArTIC - Fuente: You Tube - Licencia: Licencia estándar de YouTube. Disponible en: https://youtu.be/po7yiNQEb20?si=uvLfjbRbI9YeYTW4</span></figcaption>\n</figure>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo1-akln90gq0</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Zona informativa</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Zona informativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Zona informativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Zona informativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo1-akln90gq0</odePageId>
+      <odeBlockId>block-1774618583175-pey35sqdd</odeBlockId>
+      <blockName>Todo a tu alcance</blockName>
+      <iconName>geography</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo1-akln90gq0</odePageId>
+          <odeBlockId>block-1774618583175-pey35sqdd</odeBlockId>
+          <odeIdeviceId>idevice-1774618583171-q277g4mcr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Si durante el proceso tienes dudas, puedes pedir ayuda a tus profesores o a través de Classroom.</p>
+<p>Además, te dejo un mural de <a href="https://padlet.com/cartamalaura/la-vuelta-al-mundo-vck7kup9m58iogtt" title="">Padl</a><a href="https://padlet.com/cartamalaura/la-vuelta-al-mundo-vck7kup9m58iogtt" title="">et </a>con algunos recursos que te pueden servir para realizar la ficha técnica: encontrarás páginas para buscar información, plantillas de ejemplo y tutoriales que te ayudarán paso a paso.</p>
+<figure class="exe-figure position-center" style="width: 474px;"><img src="{{context_path}}/content/resources/mceclip0.png" alt="" width="474" height="219" />
+<figcaption class="figcaption"><span class="title">Recurso de curación de contenidos elaborado por Laura Ocaña Fernández mediante Padlet. Licencia: Creative Commons. CC BY- SA 4.0</span></figcaption>
+</figure>
+<p style="text-align: justify;"><span style="text-align: start;">También puedes hacer clic en el panel </span><a href="https://www.symbaloo.com/shared/AAAABgJfjq4AA42ADs_MDw==" title="" style="text-align: start;">Symbaloo</a><span style="text-align: start;"> para utilizar cualquiera de las herramientas digitales que se ofrecen.</span></p>
+<figure class="exe-figure position-center" style="width: 468px;"><img src="{{context_path}}/content/resources/mceclip1.png" width="468" height="217" />
+<figcaption class="figcaption"><span class="title">Entorno personal de aprendizaeje (PLE) elaborado por Laura Ocaña Fernández mediante Symbaloo. Licencia: Creative Commons. CC BY- SA 4.0</span></figcaption>
+</figure>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1774618583171-q277g4mcr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Si durante el proceso tienes dudas, puedes pedir ayuda a tus profesores o a través de Classroom.</p>\n<p>Además, te dejo un mural de <a href=\"https://padlet.com/cartamalaura/la-vuelta-al-mundo-vck7kup9m58iogtt\" title=\"\">Padl</a><a href=\"https://padlet.com/cartamalaura/la-vuelta-al-mundo-vck7kup9m58iogtt\" title=\"\">et </a>con algunos recursos que te pueden servir para realizar la ficha técnica: encontrarás páginas para buscar información, plantillas de ejemplo y tutoriales que te ayudarán paso a paso.</p>\n<figure class=\"exe-figure position-center\" style=\"width: 474px;\"><img src=\"{{context_path}}/content/resources/mceclip0.png\" alt=\"\" width=\"474\" height=\"219\" />\n<figcaption class=\"figcaption\"><span class=\"title\">Recurso de curación de contenidos elaborado por Laura Ocaña Fernández mediante Padlet. Licencia: Creative Commons. CC BY- SA 4.0</span></figcaption>\n</figure>\n<p style=\"text-align: justify;\"><span style=\"text-align: start;\">También puedes hacer clic en el panel </span><a href=\"https://www.symbaloo.com/shared/AAAABgJfjq4AA42ADs_MDw==\" title=\"\" style=\"text-align: start;\">Symbaloo</a><span style=\"text-align: start;\"> para utilizar cualquiera de las herramientas digitales que se ofrecen.</span></p>\n<figure class=\"exe-figure position-center\" style=\"width: 468px;\"><img src=\"{{context_path}}/content/resources/mceclip1.png\" width=\"468\" height=\"217\" />\n<figcaption class=\"figcaption\"><span class=\"title\">Entorno personal de aprendizaeje (PLE) elaborado por Laura Ocaña Fernández mediante Symbaloo. Licencia: Creative Commons. CC BY- SA 4.0</span></figcaption>\n</figure>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo2-qc5cvj6ur</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Paso a paso</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Paso a paso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Paso a paso</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo2-qc5cvj6ur</odePageId>
+      <odeBlockId>block-1775476605643-y56j48aip</odeBlockId>
+      <blockName>¿Qué haremos en cada sesión?</blockName>
+      <iconName>diary</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo2-qc5cvj6ur</odePageId>
+          <odeBlockId>block-1775476605643-y56j48aip</odeBlockId>
+          <odeIdeviceId>idevice-1775476605637-983hl7oem</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">🟢 <strong>Sesión 1: Introducción</strong><br /></p>
+<p style="text-align: justify;">Conozco el proyecto: crear una revista digital de viajes.<br />Entiendo qué tengo que hacer: una ficha técnica sobre un país.<br />Formo mi grupo de trabajo.<br />Elegimos el país que vamos a investigar.<br /> <br />🔵 <strong>Sesión 2: Búsqueda de información</strong></p>
+<p style="text-align: justify;">Busco información sobre mi país (ubicación, bandera, idioma, gastronomía…).<br />Utilizo los recursos (Padlet, Symbaloo…).<br />Leo y comprendo la información encontrada.<br /> <br />🟡 <strong>Sesión 3: Organización de la información</strong><br /></p>
+<p style="text-align: justify;">Selecciono la información más importante.<br />Escribo con mis propias palabras (sin copiar).<br />Organizo la información en apartados.<br /> <br />🟣 <strong>Sesión 4: Creación del producto final en Canva</strong><br /></p>
+<p style="text-align: justify;">Uso Canva para diseñar la ficha técnica digital.<br />Añado textos, imágenes y títulos.<br />Organizo la información de forma clara y atractiva.<br /> <br />🔴 <strong>Sesión 5: Exposición oral y autoevaluación</strong><br /></p>
+<p style="text-align: justify;">Expongo mi trabajo junto a mi grupo.<br />Escucho y respeto a mis compañeros y compañeras.<br />Reflexiono sobre mi trabajo y completo la autoevaluación.</p>
+<p style="text-align: justify;">A continuación, puedes ver una <a href="https://canva.link/uw6go8lvs8dipjo" title="">línea de tiempo</a> donde se recogen las actividades que realizaremos en cada sesión, el tipo de agrupamiento, la duración, el espacio donde se desarrolla cada sesión, así como las herramientas digitales y recursos empleados: </p>
+<figure class="exe-figure position-center" style="text-align: justify;"><em><img src="{{context_path}}/content/resources/mceclip2.png" width="605" height="333" /></em>
+<figcaption class="figcaption"><span class="title">Laura Ocaña Fernández. Línea temporal. Creative Commons CC-BY-NC-SA </span></figcaption>
+</figure>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775476605637-983hl7oem","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">🟢 <strong>Sesión 1: Introducción</strong><br /></p>\n<p style=\"text-align: justify;\">Conozco el proyecto: crear una revista digital de viajes.<br />Entiendo qué tengo que hacer: una ficha técnica sobre un país.<br />Formo mi grupo de trabajo.<br />Elegimos el país que vamos a investigar.<br /> <br />🔵 <strong>Sesión 2: Búsqueda de información</strong></p>\n<p style=\"text-align: justify;\">Busco información sobre mi país (ubicación, bandera, idioma, gastronomía…).<br />Utilizo los recursos (Padlet, Symbaloo…).<br />Leo y comprendo la información encontrada.<br /> <br />🟡 <strong>Sesión 3: Organización de la información</strong><br /></p>\n<p style=\"text-align: justify;\">Selecciono la información más importante.<br />Escribo con mis propias palabras (sin copiar).<br />Organizo la información en apartados.<br /> <br />🟣 <strong>Sesión 4: Creación del producto final en Canva</strong><br /></p>\n<p style=\"text-align: justify;\">Uso Canva para diseñar la ficha técnica digital.<br />Añado textos, imágenes y títulos.<br />Organizo la información de forma clara y atractiva.<br /> <br />🔴 <strong>Sesión 5: Exposición oral y autoevaluación</strong><br /></p>\n<p style=\"text-align: justify;\">Expongo mi trabajo junto a mi grupo.<br />Escucho y respeto a mis compañeros y compañeras.<br />Reflexiono sobre mi trabajo y completo la autoevaluación.</p>\n<p style=\"text-align: justify;\">A continuación, puedes ver una <a href=\"https://canva.link/uw6go8lvs8dipjo\" title=\"\">línea de tiempo</a> donde se recogen las actividades que realizaremos en cada sesión, el tipo de agrupamiento, la duración, el espacio donde se desarrolla cada sesión, así como las herramientas digitales y recursos empleados: </p>\n<figure class=\"exe-figure position-center\" style=\"text-align: justify;\"><em><img src=\"{{context_path}}/content/resources/mceclip2.png\" width=\"605\" height=\"333\" /></em>\n<figcaption class=\"figcaption\"><span class=\"title\">Laura Ocaña Fernández. Línea temporal. Creative Commons CC-BY-NC-SA </span></figcaption>\n</figure>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+      <odeBlockId>block-1775496976366-wxux5k0d0</odeBlockId>
+      <blockName>Síntesis de la SdA</blockName>
+      <iconName>math</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+          <odeBlockId>block-1775496976366-wxux5k0d0</odeBlockId>
+          <odeIdeviceId>idevice-1775496976359-7xudkl9a3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">La situación de aprendizaje se desarrolla principalmente en el área de <strong>Lengua Castellana y Literatura</strong>, integrando de forma interdisciplinar saberes básicos de Matemáticas, Inglés y Geografía e Historia. Se imparte en lengua castellana y está dirigida a alumnado de <strong>1.º de ESO</strong>, incluyendo estudiantes con necesidades específicas de apoyo educativo (NEAE).</p>
+<p style="text-align: justify;">El proyecto consiste en la elaboración, en grupos cooperativos, de una<strong> ficha técnica digital </strong>sobre un país utilizando <strong>Canva</strong>. Para ello, el alumnado investiga y selecciona información relevante (aspectos básicos, gastronomía, arquitectura y festividades), la organiza y la reformula, desarrollando competencias relacionadas con la comprensión lectora y la expresión escrita. Como <strong>producto final</strong>, diseñan una presentación visual y realizan una exposición oral. Todas las producciones se recopilan en una revista digital de destinos turísticos, que se presenta a una <strong>agencia local.</strong></p>
+<p style="text-align: justify;">El <strong>centro de interés</strong> gira en torno al conocimiento de diferentes países, partiendo de la motivación del alumnado por los viajes. La <strong>metodología </strong>se basa en el aprendizaje cooperativo y la codocencia entre la especialista en Lengua y la maestra de Pedagogía Terapéutica, favoreciendo una atención inclusiva.</p>
+<p style="text-align: justify;">La <strong>temporalización</strong> abarca 5 sesiones de una hora. Esta propuesta surge de la reflexión sobre la práctica docente previa, incorporando mejoras en la secuenciación, el uso de TIC y la organización del trabajo cooperativo. Asimismo, se alinea con la normativa andaluza, promoviendo el desarrollo integrado de la competencia lingüística y digital, y facilitando el acceso al currículo mediante apoyos y andamiajes para el alumnado con NEAE.</p>
+<p style="text-align: justify;">No obstante, se muestra de forma más detallada una <strong>presentación</strong> sobre las características de esta Situación de Aprendizaje titulada <a href="https://canva.link/1x11kdi345vcpoi" title="">"Exploramos el mundo: creación de una revista digital de destinos turísticos”: </a></p>
+<figure class="exe-figure position-center" style="width: 387px;"><em><img src="{{context_path}}/content/resources/mceclip3.png" width="387" height="270" /></em>
+<figcaption class="figcaption"><span class="title">Laura Ocaña Fernández. SdA "“Exploramos el mundo: creación de una revista digital de destinos turísticos”. Creative Commons CC -BY-NC-SA"</span></figcaption>
+</figure>
+<p style="text-align: justify;"></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775496976359-7xudkl9a3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">La situación de aprendizaje se desarrolla principalmente en el área de <strong>Lengua Castellana y Literatura</strong>, integrando de forma interdisciplinar saberes básicos de Matemáticas, Inglés y Geografía e Historia. Se imparte en lengua castellana y está dirigida a alumnado de <strong>1.º de ESO</strong>, incluyendo estudiantes con necesidades específicas de apoyo educativo (NEAE).</p>\n<p style=\"text-align: justify;\">El proyecto consiste en la elaboración, en grupos cooperativos, de una<strong> ficha técnica digital </strong>sobre un país utilizando <strong>Canva</strong>. Para ello, el alumnado investiga y selecciona información relevante (aspectos básicos, gastronomía, arquitectura y festividades), la organiza y la reformula, desarrollando competencias relacionadas con la comprensión lectora y la expresión escrita. Como <strong>producto final</strong>, diseñan una presentación visual y realizan una exposición oral. Todas las producciones se recopilan en una revista digital de destinos turísticos, que se presenta a una <strong>agencia local.</strong></p>\n<p style=\"text-align: justify;\">El <strong>centro de interés</strong> gira en torno al conocimiento de diferentes países, partiendo de la motivación del alumnado por los viajes. La <strong>metodología </strong>se basa en el aprendizaje cooperativo y la codocencia entre la especialista en Lengua y la maestra de Pedagogía Terapéutica, favoreciendo una atención inclusiva.</p>\n<p style=\"text-align: justify;\">La <strong>temporalización</strong> abarca 5 sesiones de una hora. Esta propuesta surge de la reflexión sobre la práctica docente previa, incorporando mejoras en la secuenciación, el uso de TIC y la organización del trabajo cooperativo. Asimismo, se alinea con la normativa andaluza, promoviendo el desarrollo integrado de la competencia lingüística y digital, y facilitando el acceso al currículo mediante apoyos y andamiajes para el alumnado con NEAE.</p>\n<p style=\"text-align: justify;\">No obstante, se muestra de forma más detallada una <strong>presentación</strong> sobre las características de esta Situación de Aprendizaje titulada <a href=\"https://canva.link/1x11kdi345vcpoi\" title=\"\">\"Exploramos el mundo: creación de una revista digital de destinos turísticos”: </a></p>\n<figure class=\"exe-figure position-center\" style=\"width: 387px;\"><em><img src=\"{{context_path}}/content/resources/mceclip3.png\" width=\"387\" height=\"270\" /></em>\n<figcaption class=\"figcaption\"><span class=\"title\">Laura Ocaña Fernández. SdA \"“Exploramos el mundo: creación de una revista digital de destinos turísticos”. Creative Commons CC -BY-NC-SA\"</span></figcaption>\n</figure>\n<p style=\"text-align: justify;\"></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+      <odeBlockId>block-1775497831902-5wllk7zmg</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName>perform</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+          <odeBlockId>block-1775497831902-5wllk7zmg</odeBlockId>
+          <odeIdeviceId>idevice-1775497831899-709u07qzh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">En este apartado, se muestran los <a href="https://docs.google.com/document/d/1VPRbWda8dSkoTujHJ2R0q14SaizrIA0jNpizMbFKy4U/edit?usp=sharing" title="">criterios de evaluación </a>seleccionados para el área de Lengua Castellana y Literatura en 1.º ESO, los cuales están vinculados a las diferentes tareas y actividades de la Situación de Aprendizaje, garantizando así una evaluación formativa y competencial.</p>
+<p style="text-align: justify;">Además de las diferentes tareas secuenciadas con sus respectivos criterios de evaluación, se incluyen otros aspectos como el agrupamiento, duración de la actividad y herramientas usadas, con la finalidad de facilitar la organización y planificación al profesorado: </p>
+<figure class="exe-figure position-center" style="width: 489px;"><em><img src="{{context_path}}/content/resources/mceclip4.png" width="489" height="234" /></em>
+<figcaption class="figcaption"><span class="title">Laura Ocaña Fernández. Criterios de evaluación. Creativa Commons CC-BY-NC-SA</span></figcaption>
+</figure>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775497831899-709u07qzh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">En este apartado, se muestran los <a href=\"https://docs.google.com/document/d/1VPRbWda8dSkoTujHJ2R0q14SaizrIA0jNpizMbFKy4U/edit?usp=sharing\" title=\"\">criterios de evaluación </a>seleccionados para el área de Lengua Castellana y Literatura en 1.º ESO, los cuales están vinculados a las diferentes tareas y actividades de la Situación de Aprendizaje, garantizando así una evaluación formativa y competencial.</p>\n<p style=\"text-align: justify;\">Además de las diferentes tareas secuenciadas con sus respectivos criterios de evaluación, se incluyen otros aspectos como el agrupamiento, duración de la actividad y herramientas usadas, con la finalidad de facilitar la organización y planificación al profesorado: </p>\n<figure class=\"exe-figure position-center\" style=\"width: 489px;\"><em><img src=\"{{context_path}}/content/resources/mceclip4.png\" width=\"489\" height=\"234\" /></em>\n<figcaption class=\"figcaption\"><span class=\"title\">Laura Ocaña Fernández. Criterios de evaluación. Creativa Commons CC-BY-NC-SA</span></figcaption>\n</figure>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+      <odeBlockId>block-1775498467591-rwmpzv7ca</odeBlockId>
+      <blockName>Consejos para el profesorado</blockName>
+      <iconName>agreement</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo3-5ag8opwwx</odePageId>
+          <odeBlockId>block-1775498467591-rwmpzv7ca</odeBlockId>
+          <odeIdeviceId>idevice-1775498467588-wj27m0gd7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">De <strong>forma general</strong>, se recomienda ajustar el ritmo de trabajo a las necesidades del alumnado, fomentar el trabajo cooperativo y promover un uso adecuado y responsable de las herramientas digitales. También es importante anticipar posibles problemas técnicos y disponer de alternativas que permitan continuar con la actividad sin interrupciones. </p>
+<p style="text-align: justify;">Cabe destacar que este recurso debe entenderse como una guía flexible. Es conveniente presentar el proyecto de forma motivadora, acompañar al alumnado durante todo el proceso y favorecer momentos de reflexión sobre lo aprendido, promoviendo así un aprendizaje activo e inclusivo.</p>
+<p style="text-align: justify;">Otras <strong>recomendaciones más específicas</strong> son: </p>
+<ul>
+<li>Explicar claramente el producto final y mostrar ejemplos.</li>
+<li>Facilitar recursos para la búsqueda de información (Padlet).</li>
+<li style="text-align: justify;">Enseñar a seleccionar y resumir la información con palabras propias.</li>
+<li style="text-align: justify;">Proporcionar plantillas para organizar los contenidos en Canva.</li>
+<li style="text-align: justify;">Supervisar y acompañar el trabajo en grupo (en codocencia con el especialista en PT).</li>
+<li style="text-align: justify;">Facilitar tutoriales sobre el manejo de Canva.</li>
+<li style="text-align: justify;">Preparar al alumnado para la exposición oral (por ejemplo, usando autoinstrucciones).</li>
+<li style="text-align: justify;">Utilizar instrumentos de evaluación claros desde el inicio e incluir la autoevaluación.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775498467588-wj27m0gd7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">De <strong>forma general</strong>, se recomienda ajustar el ritmo de trabajo a las necesidades del alumnado, fomentar el trabajo cooperativo y promover un uso adecuado y responsable de las herramientas digitales. También es importante anticipar posibles problemas técnicos y disponer de alternativas que permitan continuar con la actividad sin interrupciones. </p>\n<p style=\"text-align: justify;\">Cabe destacar que este recurso debe entenderse como una guía flexible. Es conveniente presentar el proyecto de forma motivadora, acompañar al alumnado durante todo el proceso y favorecer momentos de reflexión sobre lo aprendido, promoviendo así un aprendizaje activo e inclusivo.</p>\n<p style=\"text-align: justify;\">Otras <strong>recomendaciones más específicas</strong> son: </p>\n<ul>\n<li>Explicar claramente el producto final y mostrar ejemplos.</li>\n<li>Facilitar recursos para la búsqueda de información (Padlet).</li>\n<li style=\"text-align: justify;\">Enseñar a seleccionar y resumir la información con palabras propias.</li>\n<li style=\"text-align: justify;\">Proporcionar plantillas para organizar los contenidos en Canva.</li>\n<li style=\"text-align: justify;\">Supervisar y acompañar el trabajo en grupo (en codocencia con el especialista en PT).</li>\n<li style=\"text-align: justify;\">Facilitar tutoriales sobre el manejo de Canva.</li>\n<li style=\"text-align: justify;\">Preparar al alumnado para la exposición oral (por ejemplo, usando autoinstrucciones).</li>\n<li style=\"text-align: justify;\">Utilizar instrumentos de evaluación claros desde el inicio e incluir la autoevaluación.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo6-b7u7hb7lr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Evaluación</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo6-b7u7hb7lr</odePageId>
+      <odeBlockId>block-1775499126678-ybyl1gj1c</odeBlockId>
+      <blockName>Instrumentos de evaluación</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo6-b7u7hb7lr</odePageId>
+          <odeBlockId>block-1775499126678-ybyl1gj1c</odeBlockId>
+          <odeIdeviceId>idevice-1775499126675-l2fsvk091</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Para comprobar cuánto habéis aprendido en esta SdA, vamos a utilizar diferentes <strong>instrumentos de evaluación.</strong></p>
+<p style="text-align: justify;">En primer lugar, la especialista de Lengua junto conmigo (heteroevaluación) valoraremos vuestro producto final, es decir, la <strong>ficha técnica digital</strong>, a través de una <strong>rúbrica </strong>que tenéis disponible desde el inicio del proceso. De este modo, podréis conocer y tener en cuenta qué aspectos concretos se van a evaluar: </p>
+<p style="text-align: justify;"><img src="{{context_path}}/content/resources/mceclip6.png" width="567" height="293" /></p>
+<p style="text-align: justify;">En segundo lugar, realizaremos una autoevaluación mediante este <strong><a href="https://docs.google.com/forms/d/e/1FAIpQLSfYrzrH0cPVOXxF-uqg4kEv1Ma80f_xjPD_vvC3p2iRCkbS8Q/viewform" title="">formulario de Google</a>.</strong> Este instrumento os permitirá valorar vuestra <strong>exposición oral </strong>a través de diferentes aspectos, como la fluidez, la pronunciación, la comprensión, el ritmo, el volumen, la entonación, el uso de pausas, el contacto visual, la postura, los gestos, el ensayo previo, la seguridad y la dependencia de la lectura.</p>
+<p style="text-align: justify;"></p>
+<figure class="exe-figure position-center" style="width: 309px;"><strong><img src="{{context_path}}/content/resources/mceclip7.png" width="309" height="329" /></strong>
+<figcaption class="figcaption"><span class="title">Laura Ocaña Fernández. Autoevaluación expresión oral. Creative Commons CC-BY-NC-SA</span></figcaption>
+</figure>
+<p style="text-align: justify;">Por último, evaluaremos el <strong>trabajo cooperativo</strong> mediante una <a href="https://canva.link/x87sp7ylvcqd8d5" title=""><strong>diana de coevaluación</strong></a>. A través de este instrumento, valorarás distintos aspectos del trabajo en grupo, como la responsabilidad, el respeto, el cumplimiento de los roles asignados, la participación, entre otros: </p>
+<figure class="exe-figure position-center"><em><img src="{{context_path}}/content/resources/mceclip8.png" width="609" height="433" /></em>
+<figcaption class="figcaption"><span class="title">Laura Ocaña Fernández. Diana de coevaluación. Creative Commons CC-BY-NC-SA</span></figcaption>
+</figure>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775499126675-l2fsvk091","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Para comprobar cuánto habéis aprendido en esta SdA, vamos a utilizar diferentes <strong>instrumentos de evaluación.</strong></p>\n<p style=\"text-align: justify;\">En primer lugar, la especialista de Lengua junto conmigo (heteroevaluación) valoraremos vuestro producto final, es decir, la <strong>ficha técnica digital</strong>, a través de una <strong>rúbrica </strong>que tenéis disponible desde el inicio del proceso. De este modo, podréis conocer y tener en cuenta qué aspectos concretos se van a evaluar: </p>\n<p style=\"text-align: justify;\"><img src=\"{{context_path}}/content/resources/mceclip6.png\" width=\"567\" height=\"293\" /></p>\n<p style=\"text-align: justify;\">En segundo lugar, realizaremos una autoevaluación mediante este <strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfYrzrH0cPVOXxF-uqg4kEv1Ma80f_xjPD_vvC3p2iRCkbS8Q/viewform\" title=\"\">formulario de Google</a>.</strong> Este instrumento os permitirá valorar vuestra <strong>exposición oral </strong>a través de diferentes aspectos, como la fluidez, la pronunciación, la comprensión, el ritmo, el volumen, la entonación, el uso de pausas, el contacto visual, la postura, los gestos, el ensayo previo, la seguridad y la dependencia de la lectura.</p>\n<p style=\"text-align: justify;\"></p>\n<figure class=\"exe-figure position-center\" style=\"width: 309px;\"><strong><img src=\"{{context_path}}/content/resources/mceclip7.png\" width=\"309\" height=\"329\" /></strong>\n<figcaption class=\"figcaption\"><span class=\"title\">Laura Ocaña Fernández. Autoevaluación expresión oral. Creative Commons CC-BY-NC-SA</span></figcaption>\n</figure>\n<p style=\"text-align: justify;\">Por último, evaluaremos el <strong>trabajo cooperativo</strong> mediante una <a href=\"https://canva.link/x87sp7ylvcqd8d5\" title=\"\"><strong>diana de coevaluación</strong></a>. A través de este instrumento, valorarás distintos aspectos del trabajo en grupo, como la responsabilidad, el respeto, el cumplimiento de los roles asignados, la participación, entre otros: </p>\n<figure class=\"exe-figure position-center\"><em><img src=\"{{context_path}}/content/resources/mceclip8.png\" width=\"609\" height=\"433\" /></em>\n<figcaption class=\"figcaption\"><span class=\"title\">Laura Ocaña Fernández. Diana de coevaluación. Creative Commons CC-BY-NC-SA</span></figcaption>\n</figure>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo7-mk7h3ykvg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Atención a la diversidad</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo7-mk7h3ykvg</odePageId>
+      <odeBlockId>block-1775500260969-qp9bkgeyn</odeBlockId>
+      <blockName>Atención a la Diversidad</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo7-mk7h3ykvg</odePageId>
+          <odeBlockId>block-1775500260969-qp9bkgeyn</odeBlockId>
+          <odeIdeviceId>idevice-1775500260965-984djrqpm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">Este proyecto se fundamenta en los principios del<strong> Diseño Universal para el Aprendizaje</strong> (DUA), ofreciendo múltiples formas de representación, acción y expresión y compromiso, para responder a las necesidades de todo el alumnado: </p>
+<ul>
+<li style="text-align: justify;"><strong>Representación: </strong>la información se presenta en diversos formatos para facilitar su comprensión: textos adaptados (por ejemplo, con tipografía OpenDyslexic), vídeos explicativos con subtítulos y apoyos visuales. <br /></li>
+<li style="text-align: justify;"><strong>Acción y expresión:</strong> el alumnado puede participar de distintas maneras en la elaboración del producto final, utilizando herramientas digitales como Canva, escribiendo, creando presentaciones visuales o grabaciones. Se proporcionan plantillas y esquemas que facilitan organizar la información y expresar lo aprendido.</li>
+<li style="text-align: justify;"><strong>Compromiso:</strong> se fomenta la motivación mediante el trabajo cooperativo en grupos heterogéneos, flexibles y con perspectiva de género, favoreciendo la inclusión, la participación activa y la ayuda entre iguales. También se promueve la reflexión sobre el aprendizaje y la autoevaluación.</li>
+</ul>
+<p style="text-align: justify;">Asimismo, se incorporan medidas de atención a la diversidad como adaptaciones en la cantidad y complejidad de la información, andamiajes, ejemplos y recursos variados que permiten ajustar el aprendizaje a diferentes ritmos y estilos. Además, la codocencia entre la especialista de Lengua y la maestra de PT facilita un acompañamiento individualizado, especialmente al alumnado con NEAE. </p>
+<p style="text-align: justify;">Desde la perspectiva del especialista en PT, la intervención se centra en garantizar el acceso al currículo, priorizando los contenidos de los Programas Específicos del alumnado con NEAE y favoreciendo funciones ejecutivas como la memoria de trabajo, la atención y los procesos lectores. De esta manera, se asegura un aprendizaje significativo, activo e inclusivo, que integra competencias digitales, lingüísticas y sociales.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775500260965-984djrqpm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">Este proyecto se fundamenta en los principios del<strong> Diseño Universal para el Aprendizaje</strong> (DUA), ofreciendo múltiples formas de representación, acción y expresión y compromiso, para responder a las necesidades de todo el alumnado: </p>\n<ul>\n<li style=\"text-align: justify;\"><strong>Representación: </strong>la información se presenta en diversos formatos para facilitar su comprensión: textos adaptados (por ejemplo, con tipografía OpenDyslexic), vídeos explicativos con subtítulos y apoyos visuales. <br /></li>\n<li style=\"text-align: justify;\"><strong>Acción y expresión:</strong> el alumnado puede participar de distintas maneras en la elaboración del producto final, utilizando herramientas digitales como Canva, escribiendo, creando presentaciones visuales o grabaciones. Se proporcionan plantillas y esquemas que facilitan organizar la información y expresar lo aprendido.</li>\n<li style=\"text-align: justify;\"><strong>Compromiso:</strong> se fomenta la motivación mediante el trabajo cooperativo en grupos heterogéneos, flexibles y con perspectiva de género, favoreciendo la inclusión, la participación activa y la ayuda entre iguales. También se promueve la reflexión sobre el aprendizaje y la autoevaluación.</li>\n</ul>\n<p style=\"text-align: justify;\">Asimismo, se incorporan medidas de atención a la diversidad como adaptaciones en la cantidad y complejidad de la información, andamiajes, ejemplos y recursos variados que permiten ajustar el aprendizaje a diferentes ritmos y estilos. Además, la codocencia entre la especialista de Lengua y la maestra de PT facilita un acompañamiento individualizado, especialmente al alumnado con NEAE. </p>\n<p style=\"text-align: justify;\">Desde la perspectiva del especialista en PT, la intervención se centra en garantizar el acceso al currículo, priorizando los contenidos de los Programas Específicos del alumnado con NEAE y favoreciendo funciones ejecutivas como la memoria de trabajo, la atención y los procesos lectores. De esta manera, se asegura un aprendizaje significativo, activo e inclusivo, que integra competencias digitales, lingüísticas y sociales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnoaglo8-3qkz2cqcb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnoaglo8-3qkz2cqcb</odePageId>
+      <odeBlockId>block-1775506276520-25d11xmvj</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnoaglo8-3qkz2cqcb</odePageId>
+          <odeBlockId>block-1775506276520-25d11xmvj</odeBlockId>
+          <odeIdeviceId>idevice-1775506276519-bjfhn0v80</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">“Exploramos el mundo: creación de una revista digital de destinos turísticos”</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Este recurso educativo ha sido elaborado para el alumnado de 1.º ESO dentro del área de Lengua Castellana y Literatura. Su objetivo principal es desarrollar competencias específicas de esta área, relacionadas con la comprensión lectora, la expresión oral y escrita, al mismo tiempo que se fomenta la competencia digital. Como producto final, el alumnado realizará una ficha técnica digital de un país. Estas fichas, junto con las de sus compañeros, formarán una revista digital de destinos turísticos que se enviará a la agencia de viajes de la localidad. De forma resumida, para elaborar la ficha técnica, el alumnado utilizará Canva y realizará tareas que consisten en buscar información de un país, organizarla y representarla visualmente, para después realizar una exposición oral.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Laura Ocaña Fernández</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - non commercial - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
